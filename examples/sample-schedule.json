@@ -1,0 +1,44 @@
+{
+  "project_weeks": 11,
+  "tasks": [
+    {
+      "id": "A",
+      "name": "Define scope",
+      "duration": 2,
+      "predecessors": []
+    },
+    {
+      "id": "B",
+      "name": "Draft design",
+      "duration": 3,
+      "predecessors": [
+        { "id": "A", "type": "FS", "lag": 0 }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Site prep",
+      "duration": 2,
+      "predecessors": [
+        { "id": "A", "type": "SS", "lag": 1 }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Build",
+      "duration": 4,
+      "predecessors": [
+        { "id": "B", "type": "FS", "lag": 0 },
+        { "id": "C", "type": "FS", "lag": 0 }
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Review",
+      "duration": 2,
+      "predecessors": [
+        { "id": "D", "type": "FS", "lag": 0 }
+      ]
+    }
+  ]
+}
